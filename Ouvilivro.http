@@ -1,0 +1,11 @@
+@Ouvilivro_HostAddress = http://localhost:5107
+
+GET {{Ouvilivro_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Ouvilivro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
