@@ -1,5 +1,7 @@
 # Ouvilivro
 
+![.NET](https://img.shields.io/badge/.NET-11-512BD4?logo=dotnet&logoColor=white)
+
 Audiobook player que toca o áudio e mostra o texto do livro em sincronia com a posição da narração. Biblioteca de livros, usuários, progresso de leitura por usuário, avaliações e comentários.
 
 Projeto pessoal, em desenvolvimento.
